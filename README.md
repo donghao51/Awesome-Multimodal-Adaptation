@@ -23,6 +23,8 @@ Five multimodal adaptation scenarios are discussed in this survey. (a) Multimoda
 
 🤗 Contributions to new resources and articles are always welcome!
 
+For protocol-separated benchmarks and evaluation guidance in multimodal sentiment analysis, see [Awesome-MLLM-MSA](https://github.com/MMAC-Framework/Awesome-MLLM-MSA), maintained by the MMAC-Framework / Aplus reading group.
+
 **Update**: We have a new benchmark paper on [Multimodal Domain Generalization](https://www.arxiv.org/abs/2605.06643)
 
 **Update**: Our survey paper has been accepted by [TPAMI](https://ieeexplore.ieee.org/document/11342305)!
